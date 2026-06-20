@@ -124,6 +124,10 @@ Things that look helpful but cost more than they save:
 
 ## Open-Source Reference Implementations
 
+- **[ax](https://github.com/Necmttn/ax)** — Local-first session graph for
+  Claude Code and Codex that records transcripts, tool calls, skills, cost, and
+  hooks so operators can reconstruct shipped workflows and run retrospectives
+  from evidence.
 - **[autoapp-toolkit](https://github.com/jiejuefuyou/autoapp-toolkit)** — Full orchestration layer for an iOS portfolio (memory + state + ADR + verifier + secrets bootstrapping). Battle-tested running 4 apps in flight.
 - **[autoapp-hello](https://github.com/jiejuefuyou/autoapp-hello)** + 3 sister repos — Reference SwiftUI iOS apps shipped under the autonomy contract. Read the commit history to see how the agent operates day-to-day.
 
